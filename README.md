@@ -67,3 +67,28 @@ NumPy for Data Analysis
 -> Data Analysis aur visualization ke liye useful hai.
 -> Code ke saath notes aur explanations bhi likh sakte hain.
 -> Experiments aur step-by-step analysis easy ho jata hai.
+
+=========================================================================================================================================
+
+4. Working with Google Colab
+
+* What is Google Colab?
+--> Google Colab ek cloud-based notebook environment hai. Ismein browser ke through Python code likh aur execute kar sakte hain. Local machine par Jupyter install karna compulsory nahi hai.
+
+Website: https://colab.research.google.com/
+
+* Why use Google Colab?
+
+--> Installation ke bina browser mein Python run kar sakte hain.
+--> Google Drive ke saath integration.
+--> Notebook easily share kar sakte hain.
+--> Supported plans aur availability ke according CPU, GPU ya TPU runtime mil sakta hai.
+--> Data Analysis aur Machine Learning experiments ke liye useful.
+
+* How to use Google Colab?
+
+--> Google Colab website open karein.
+--> Google account se sign in karein.
+--> New Notebook select karein.
+--> Code cell mein Python code likhein.
+--> Run button ya Shift + Enter press karein.
